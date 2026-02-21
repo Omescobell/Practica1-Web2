@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<products>
+  <product>
+    <id>1</id>
+    <name>Diagnostico</name>
+    <description>Diagnostico completo y limpieza del equipo y si llegara a presentar algun fallo se informara y se dara un presupuesto para una posible reparacion</description>
+    <unitPrice>50</unitPrice>
+    <image>/assets/img/Cyber_Floys.png</image>
+    <stock>10</stock>
+  </product>
+  <product>
+    <id>2</id>
+    <name>Instalacion de Software</name>
+    <description>Instalacion de software en equipos nuevos o con sistema operativo danado</description>
+    <unitPrice>70</unitPrice>
+    <image>/assets/img/El_Pepe.png</image>
+    <stock>10</stock>
+  </product>
+  <product>
+    <id>3</id>
+    <name>Mantenimiento de Computadoras</name>
+    <description>Mantenimiento completo de computadoras (Limpieza, revision de componentes, etc)</description>
+    <unitPrice>150</unitPrice>
+    <image>/assets/img/Unknown.png</image>
+    <stock>10</stock>
+  </product>
+</products>

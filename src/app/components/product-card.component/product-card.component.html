@@ -1,0 +1,14 @@
+
+<article class="card">
+    <img [src]="product.image" alt="{{product.name}}" class="img">
+    <div class="body">
+        <div class="top">
+            <h2 class="title">{{product.name}}</h2>
+            <p class="price">${{product.unitPrice}}</p>
+        </div>
+        <p class="meta">{{product.description}}</p>
+        <p class="stock" [class.out-of-stock]="product.stock === 0">
+            {{product.stock === 0 ? 'Agotado' : 'En Stock'}} <!--Cambio de if else a ? : operador ternario -->
+        </p>
+    </div>
+</article>

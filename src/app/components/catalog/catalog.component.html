@@ -1,0 +1,12 @@
+<div class="ProStyle">
+<header>
+    <h1>ETE-Tech</h1>
+    <p>Servicios de calidad para tus necesidades en TI</p>
+</header>
+<section class="grid">
+    @for (p of products(); track $index) {
+    <app-product-card [product]="p"></app-product-card>
+    }
+</section>
+</div>
+
